@@ -6,41 +6,23 @@
 
 ## Personal
 
-### [言之有物](skills/personal-writing/SKILL.md) `personal-writing`
-
-有时候，一句话说不清楚，是因为还没找到合适的表达。有时候，是因为自己还没想清楚。
-
-我希望 AI 能陪我分辨这两种情况。在思考的时候，允许质疑和探讨。在落笔的时候，保留我的判断、口吻，以及那些尚未消除的犹豫。
+| Skill | 功能与方法 |
+| --- | --- |
+| [言之有物](skills/personal-writing/SKILL.md)<br>`personal-writing` | **梳理想法，起草或修改消息、汇报和文章。**<br>先明确写给谁、要说清什么。审稿时对照原意，标出可能改变语气、夸大结论或增加承诺的措辞，给出修改建议。 |
 
 ## Project
 
-### [融会贯通](skills/project-knowledge-map/SKILL.md) `project-knowledge-map`
-
-一个项目持续得越久，越难从今天的结果中看出它是如何一步一步走到这里的。
-
-我习惯定期和 AI 一起回顾项目中的讨论与实践，梳理知识之间的联系，重新审视过去的判断。随着认识的变化，这张知识地图也在不断生长和修正。
-
-### [尘埃落定](skills/project-archive/SKILL.md) `project-archive`
-
-一个产品结束了，它所承载的知识和经验，还可以有很长的生命。
-
-在项目告一段落时，我会和 AI 一起回到当时的处境，重新理解这个行业，审视曾经做过的设计与取舍。即使以后再也不做这个产品，也想知道，有什么值得带往下一段实践。
+| Skill | 功能与方法 |
+| --- | --- |
+| [融会贯通](skills/project-knowledge-map/SKILL.md)<br>`project-knowledge-map` | **建立和更新项目知识地图。**<br>对照讨论记录、文档和代码，区分已确认的规则、待定方案和当前实现。规则变更时，沿链接更新相关专题，注明变更依据。 |
+| [尘埃落定](skills/project-archive/SKILL.md)<br>`project-archive` | **项目结束或移交时，归档行业知识，复盘设计取舍。**<br>从本地资料还原业务流程和例外，写清当时选用某个方案的原因、代价和适用条件。单独评估删除原工程的风险。 |
 
 ## Product
 
-### [恰到好处](skills/product-craft/SKILL.md) `product-craft`
-
-一个操作需要几步，一条信息应该在什么时候出现，一段动效应该持续多久，往往很难脱离具体的使用情境来讨论。
-
-我希望 AI 能亲自走一遍用户要走的路。从业务逻辑到交互、视觉与动效，看看哪些地方还欠缺一点，哪些地方又做得太多。
-
-### [相由心生](skills/product-portfolio/SKILL.md) `product-portfolio`
-
-我希望别人通过我做的产品，慢慢了解我是一个怎样的产品经理。
-
-选择解决什么问题，愿意在哪些细节上多花一些心思，又主动放弃了什么。这些选择已经留在了产品里。
-
-和 AI 一起，把产品本身呈现好，就够了。
+| Skill | 功能与方法 |
+| --- | --- |
+| [恰到好处](skills/product-craft/SKILL.md)<br>`product-craft` | **设计、打磨和验收产品流程、界面与动效。**<br>按已确认的业务规则走完正常流程，再测试中断、重试或返回。对照界面反馈与实际结果，列出问题的复现步骤、影响和改进建议。 |
+| [相由心生](skills/product-portfolio/SKILL.md)<br>`product-portfolio` | **撰写产品介绍，整理 GitHub 仓库的 README 和 About。**<br>选一个典型任务，用截图或示例说明操作步骤、结果和设计取舍。再以访客身份检查在线体验、安装或下载入口。 |
 
 ## 使用
 
