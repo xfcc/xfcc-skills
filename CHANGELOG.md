@@ -2,7 +2,12 @@
 
 ## 2026-12-30
 
-首次收录五个 Skill，用中文名表达期待，用英文名区分用途。已在隔离环境中逐个确认 Codex 能识别独立安装的 Skill。复制时请保留[许可与署名](LICENSE.md)。
+- [言之有物](skills/personal-writing/SKILL.md) · 重写[中文检查脚本](skills/personal-writing/scripts/analyze_chinese_style.py)，把提示改成带行号的审稿问题。词表与判断条件有调整，提示数量可能变化。文件和标准输入两种用法均已通过 24 组样例检查。
+- [首页](README.md) · 补充五个 Skill 的使用情境，将[许可与署名](README.md#许可与署名)移入正文。各 Skill 简要标注参考来源，移除独立许可文件。
+
+### 首次收录
+
+五个 Skill 用中文名表达期待，用英文名区分用途。已在隔离环境中逐个确认 Codex 能识别独立安装的 Skill。
 
 - [相由心生](skills/product-portfolio/SKILL.md) · 把[如何选材](skills/product-portfolio/references/examples.md)从 GitHub 仓库整理中独立出来。即使只用一张图介绍产品，也希望读者能看出一处设计取舍。
 

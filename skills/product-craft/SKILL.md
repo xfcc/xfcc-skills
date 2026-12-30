@@ -38,7 +38,7 @@ description: "恰到好处。从使用者的实际任务出发，设计、评审
 
 ## 来源与许可
 
-由本地 `ui-craft` 等设计实践整理。排版参考 [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/)。界面去模板感的判断改编自 noai-flavor contributors 的 `noai-flavor-frontend`，融入视觉与验收方法，保留[原许可与署名](LICENSE.txt)（文字 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+由本地 `ui-craft` 等设计实践整理。排版参考 [Cuvii《字体排版》](https://cuvii.dev/notes/zh/typography/)。将 `noai-flavor-frontend` 中关于界面模板感的判断融入视觉与验收方法。原文 © 2026 noai-flavor contributors，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
 动效编排参考 Benji Taylor 的 Stageshow。无需安装 Stageshow、UI/UX Pro Max 或指定的浏览器工具。
 

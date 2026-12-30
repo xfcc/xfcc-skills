@@ -41,8 +41,8 @@ description: "言之有物。帮用户理清想表达的意思，起草、润色
 
 ## 来源与许可
 
-改编自 `noai-flavor`，重写写作原则和场景，保留检查脚本。写作流程参考 [Human Writing Skill](https://github.com/KKKKhazix/human-writing)。见[署名及许可](LICENSE.txt)（代码 MIT，文字 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+写作原则与场景改编自 `noai-flavor`，保留了事实边界。原文 © 2026 noai-flavor contributors，采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。写作流程参考 [Human Writing Skill](https://github.com/KKKKhazix/human-writing)。中文检查脚本由 SkillHub 独立实现。
 
-「王小波视角」改编自 [nuwa-skills/wangxiaobo-skill](https://github.com/nuwa-skills/wangxiaobo-skill/tree/cf13278d800c181b0e2917054549df9a94d4d5a6)，保留 [Panmax 的 MIT 许可](references/wangxiaobo/LICENSE)。
+「王小波视角」参考 Panmax 的 [wangxiaobo-skill](https://github.com/nuwa-skills/wangxiaobo-skill/tree/cf13278d800c181b0e2917054549df9a94d4d5a6)（[MIT](https://github.com/nuwa-skills/wangxiaobo-skill/blob/cf13278d800c181b0e2917054549df9a94d4d5a6/LICENSE)）。这里用读书会的例子说明如何把疑问写具体。
 
 SkillHub · © 2026 xfcc · 原创文字与指令采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。

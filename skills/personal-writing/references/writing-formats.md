@@ -16,9 +16,9 @@
 
 这个场景可以和随笔、评论、口播等写法一起用。仅在作者点明想借王小波的思路或笔法时采用。若只想换个角度分析问题，把道理讲清楚就够了。
 
-从一个人的自由、尊严或好奇心看眼前的事。找一句大家习以为常的话，姑且相信它，把道理往下推一步。谁定了规矩，谁能选择，谁付了代价？讲述者自己有没有被绕进去？允许另一种解释推翻最初的猜想。
+谈到自由、尊严或好奇心，先看一个人当天能做哪些选择。比如，读书会说参加全凭自愿。假如有人偏想留在家里读书，接下来会发生什么？再把自己放到组织者的位置上想一想，我会不会也给别人定下这样的规矩？
 
-改稿时保留作者认同的部分、反对的部分和拿不准的地方。幽默可以从事情本身长出来，也可以带一点自嘲。把讽刺留给荒唐的逻辑，给身在其中的人留些体面。想再加强一点，试试把矛盾写得更具体，少替读者解释笑点。别靠口头禅、编造的亲历或加重指责来模仿。不要冒充王小波，也不要把新写的句子署给他。
+改稿时，保留作者的立场和疑问。让读者从两件并排的小事里发现荒唐之处，给普通人的难处留一点余地。想让幽默再明显些，可以补一处有依据的细节。不要虚构亲历、堆砌口头禅或冒用王小波的署名。
 
 **例**　“我喜欢这个读书会。说好自愿参加，可不去得先请假，等人批准。我觉得这点很奇怪。”
 
@@ -26,7 +26,7 @@
 
 若组织者只是为了订座，告知一声就够了，“批准”就没有依据。再喜欢这句也该舍掉。
 
-这个场景参考了 [Panmax 的 wangxiaobo-skill](https://github.com/nuwa-skills/wangxiaobo-skill/tree/cf13278d800c181b0e2917054549df9a94d4d5a6)，保留[原许可](wangxiaobo/LICENSE)。需要更多背景或对话示范时，可选读原项目的[调研笔记](https://github.com/nuwa-skills/wangxiaobo-skill/blob/cf13278d800c181b0e2917054549df9a94d4d5a6/references/research.md)和[示例对话](https://github.com/nuwa-skills/wangxiaobo-skill/blob/cf13278d800c181b0e2917054549df9a94d4d5a6/examples/demo-conversation.md)。离线时直接用上面的例子。两份资料供参考，不能证明作者的经历或王小波的原话。引语须另核原作。
+这个场景参考了 [Panmax 的 wangxiaobo-skill](https://github.com/nuwa-skills/wangxiaobo-skill/tree/cf13278d800c181b0e2917054549df9a94d4d5a6)（[MIT](https://github.com/nuwa-skills/wangxiaobo-skill/blob/cf13278d800c181b0e2917054549df9a94d4d5a6/LICENSE)）。需要更多背景或对话示范时，可选读原项目的[调研笔记](https://github.com/nuwa-skills/wangxiaobo-skill/blob/cf13278d800c181b0e2917054549df9a94d4d5a6/references/research.md)和[示例对话](https://github.com/nuwa-skills/wangxiaobo-skill/blob/cf13278d800c181b0e2917054549df9a94d4d5a6/examples/demo-conversation.md)。离线时直接用上面的例子。两份资料供参考，不能证明作者的经历或王小波的原话。引语须另核原作。
 
 ## 日常消息与邮件
 
