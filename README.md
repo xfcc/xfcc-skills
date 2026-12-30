@@ -4,8 +4,6 @@
 
 在日常写作、项目实践和产品设计中逐渐形成，持续修订。
 
-## Personal
-
 <table>
   <thead>
     <tr><th width="12%">名称</th><th width="27%">skills</th><th>功能与方法</th></tr>
@@ -16,16 +14,6 @@
       <td><code>$personal-writing</code></td>
       <td><strong>梳理想法，起草或修改消息、汇报和文章。</strong><br>先明确写给谁、要说清什么。审稿时对照原意，标出可能改变语气、夸大结论或增加承诺的措辞，给出修改建议。</td>
     </tr>
-  </tbody>
-</table>
-
-## Project
-
-<table>
-  <thead>
-    <tr><th width="12%">名称</th><th width="27%">skills</th><th>功能与方法</th></tr>
-  </thead>
-  <tbody>
     <tr>
       <td><a href="skills/project-knowledge-map/SKILL.md">融会贯通</a></td>
       <td><code>$project-knowledge-map</code></td>
@@ -36,16 +24,6 @@
       <td><code>$project-archive</code></td>
       <td><strong>项目结束或移交时，归档行业知识，复盘设计取舍。</strong><br>从本地资料还原业务流程和例外，写清当时选用某个方案的原因、代价和适用条件。单独评估删除原工程的风险。</td>
     </tr>
-  </tbody>
-</table>
-
-## Product
-
-<table>
-  <thead>
-    <tr><th width="12%">名称</th><th width="27%">skills</th><th>功能与方法</th></tr>
-  </thead>
-  <tbody>
     <tr>
       <td><a href="skills/product-craft/SKILL.md">恰到好处</a></td>
       <td><code>$product-craft</code></td>
