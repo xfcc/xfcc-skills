@@ -1,0 +1,4 @@
+interface:
+  display_name: "恰到好处"
+  short_description: "从一次真实任务出发，审视产品取舍，打磨界面与交互，验证最终使用体验"
+  default_prompt: "请用 $product-craft 从使用者的角度审视这个产品，指出最值得改进的地方、理由和验证方法。先不修改。"

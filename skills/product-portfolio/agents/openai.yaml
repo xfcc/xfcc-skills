@@ -1,0 +1,4 @@
+interface:
+  display_name: "相由心生"
+  short_description: "从产品的实际使用中选取细节，呈现它解决的问题、体验与设计取舍"
+  default_prompt: "请用 $product-portfolio 评审这个作品的呈现方式。如果只保留一个细节，你会选什么？先说依据，不做修改。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "言之有物"
+  short_description: "陪我理清想法，保留自己的判断和口吻，写出适合读者与场合的文字"
+  default_prompt: "请用 $personal-writing 帮我把这段想法表达清楚，保留我的判断和口吻。"

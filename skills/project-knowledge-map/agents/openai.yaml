@@ -1,0 +1,4 @@
+interface:
+  display_name: "融会贯通"
+  short_description: "回顾项目对话与实践，梳理概念、关系和判断的演变，持续更新知识地图"
+  default_prompt: "请用 $project-knowledge-map 回顾这个项目的对话和材料，建立或更新 Markdown 知识地图，保留重要判断的依据与演变。"
